@@ -1,0 +1,14 @@
+# Python 3.12, Windows x64, CUDA 12.6
+--extra-index-url https://download.pytorch.org/whl/cu126
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+torch==2.14.1+cu126
+torchvision==0.29.1+cu126
+transformers==5.21.0
+ipykernel==7.4.0
+pytest==9.2.0
+tqdm==4.70.2
